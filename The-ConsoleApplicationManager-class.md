@@ -41,12 +41,12 @@ To make this possible , the definition of the 'TheArguments' class musst provide
 ```C#
    internal class TheArguments
    {
-      [Argument("Path", "p")]                     // The Argument attribute can be used to to mark this property as
-      public string Path { get; set; }            // an argument that will be set from the command line. 
-                                                  // usage in call => path="anyValue" or p:""otherValue"
+      [Argument("Path", "p")]          // The Argument attribute can be used to to mark this property as
+      public string Path { get; set; } // an argument that will be set from the command line. 
+                                       // usage in call => path="anyValue" or p:""otherValue"
 
-      [Option("WaitForKey", "w")]                 // An boolean property could also use the Option attribute to indicate 
-      public bool WaitForDebugger { get; set; }   // that this is a kind of flag.
-                                                  // usage in call => -WaitForKey or -w
+      [Option("WaitForKey", "w")]      // An boolean property could also use the Option attribute to indicate 
+      public bool Wait { get; set; }   // that this is a kind of flag.
+                                       // usage in call => -WaitForKey or -w
    }
 ```
