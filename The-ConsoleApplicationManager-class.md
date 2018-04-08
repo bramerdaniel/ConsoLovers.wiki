@@ -32,3 +32,7 @@ So implemementing the 'TheApplication' class would look like this.
    }
 ```
 **NOTE** You have already left this ugly static context of the main method, and are ready to write clean code here ! 
+
+The 'RunWith' method gets called when you run your application (with or without command line arguments).
+To react on a call that was performed without passing any parameters,(e.g. to provide your own help) you could override the 'RunWithoutArguments' method.
+The instance of the 'TheArguments' parameters class will be created and filled with the passed command line parameters.
