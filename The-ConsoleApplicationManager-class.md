@@ -12,10 +12,10 @@ This could look something like this:
 ```
 The class 'TheApplication' must inherit from the 'IApplication' or 'IApplication&lt;T&gt;' interface, otherwise you will get an exception because the 'ConsoleApplicationManager' does not know what to do.
 
-To make life realy simple, we use the 'ConsoleApplicationWith&lt;T&gt;' class as base class in our sample.
+To make life realy simple, we use the 'ConsoleApplication&lt;T&gt;' class as base class in our sample.
 So implemementing the 'TheApplication' class would look like this.   
 ```C#
-   public class TheApplication : ConsoleApplicationWith<TheArguments>
+   public class TheApplication : ConsoleApplication<TheArguments>
    {
       public TheApplication(ICommandLineEngine commandLineEngine)
          : base(commandLineEngine)
