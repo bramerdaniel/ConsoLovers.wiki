@@ -1,5 +1,5 @@
 1. Attributes for command line arguments
-- [[ArgumentAttribute|CommandLineAttributes]]
+- [[ArgumentAttribute|ArgumentAttribute]]
 - [[OptionAttribute|OptionAttribute]]
 - [[IndexedArgumentAttribute|IndexedArgumentAttribute]]
 - [[CommandAttribute|CommandAttribute]]
