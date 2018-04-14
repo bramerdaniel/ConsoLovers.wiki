@@ -44,3 +44,8 @@ This looks typically something like this:
 
 Now start you application using one of the defined help command identifiers.
 > XCopyApp.exe -?
+
+You should allready see a help like this.
+
+![XCopyApplication](https://github.com/bramerdaniel/ConsoLovers/blob/master/src/Documentation/SimpleHelp.png)
+
