@@ -58,7 +58,7 @@ The minimal definition of the 'XCopyArguments' class would look like this:
       public string Destination { get; set; }
    }
 ```
-For more details about the available attributes that can be used see the [CommandLineAttributes](https://github.com/bramerdaniel/ConsoLovers/wiki/3.-CommandLineAttributes) page. 
+For more details about the available attributes that can be used see the [[argument attributes page|ArgumentAttributes]]. 
  - Run the application (comming soon)
  - Using commands + default command (comming soon)
  - Creating a command line argument help  (comming soon)
