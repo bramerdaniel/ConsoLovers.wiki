@@ -1,4 +1,4 @@
-1. Attributes for command line arguments
+[[Attributes for command line arguments|ArgumentAttributes]]
 - [[ArgumentAttribute|ArgumentAttribute]]
 - [[OptionAttribute|OptionAttribute]]
 - [[IndexedArgumentAttribute|IndexedArgumentAttribute]]
