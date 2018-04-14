@@ -7,7 +7,7 @@ This is where the toolkit realy shines and does most of the work for you.
 
 In order to have a generated help you have to do two things.
 
-1. Declare a command property of type [HelpCommand](https://github.com/bramerdaniel/ConsoLovers/blob/master/src/ConsoLovers.ConsoleToolkit.Core/CommandLineArguments/HelpCommand.cs) in your arguments class.
+1. Declare a command property of type [HelpCommand](https://github.com/bramerdaniel/ConsoLovers/blob/master/src/ConsoLovers.ConsoleToolkit.Core/CommandLineArguments/HelpCommand.cs) in your arguments class and apply the [[CommandAttribute|CommandAttribute]] to it.
 This looks typically something like this:
 
 ```C#
@@ -15,6 +15,8 @@ This looks typically something like this:
       [HelpText("Displays the help you are watching at the moment.", "None")]
       public HelpCommand Help { get; set; }
 ```
+**NOTE** This is not really required. If you don't want to work with commands you can have a look at the [ICommadLineEngine](https://github.com/bramerdaniel/ConsoLovers/blob/master/src/ConsoLovers.ConsoleToolkit.Core/CommandLineArguments/ICommandLineEngine.cs) interface. That provides the methods the [HelpCommand](https://github.com/bramerdaniel/ConsoLovers/blob/master/src/ConsoLovers.ConsoleToolkit.Core/CommandLineArguments/HelpCommand.cs) used for printing the help on the console.
+
 2. Decorate all properties in your argument classes with the HelpTextAttribute (and the DetailedHelpTextAttribute if wanted). This can be done for all argument classes (the root class defining the commands, and all the command argument classes as well) 
 
 ```C#
