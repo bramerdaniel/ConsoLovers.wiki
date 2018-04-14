@@ -1,0 +1,11 @@
+There are four attributes that derive from 'CommandLineAttribute' at the moment. 
+All of them can be used to decorate a property (normal fields are not supported) of your 'argument' class in order to give it a special meaning.
+- Argument
+- Option
+- IndexedArgument
+- Command
+
+Additionally there are some attributes that can be used to modify the behavior of the toolkit.
+- HelpTextAttribute
+- DetailedHelpTextAttribute
+- ArgumentValidatorAttribute
