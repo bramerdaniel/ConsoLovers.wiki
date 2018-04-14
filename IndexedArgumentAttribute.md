@@ -12,3 +12,5 @@ This can be used if you don't want to make it necessary for the user of your app
 E.g. if your application can copy a file from parameter 'Source' to 'Destination' you probably want to call it like this:
 
 > mycopy.exe "C:\temp\anyFile.txt" "D:\dest\anyFile.txt" 
+
+For the other available attributes see the [[argument attributes|ArgumentAttributes]] page
