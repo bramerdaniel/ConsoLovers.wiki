@@ -1,5 +1,7 @@
 [[ConsoleApplication|ConsoleApplication]]
 
+[[ConsoleApplicationManager|ConsoleApplicationManager]]
+
 [[ArgumentAttributes|ArgumentAttributes]]
 - [[ArgumentAttribute|ArgumentAttribute]]
 - [[OptionAttribute|OptionAttribute]]
