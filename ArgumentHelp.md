@@ -15,3 +15,31 @@ This looks typically something like this:
       [HelpText("Displays the help you are watching at the moment.", "None")]
       public HelpCommand Help { get; set; }
 ```
+2. Decorate all properties in your argument classes with the HelpTextAttribute (and the DetailedHelpTextAttribute if wanted). This can be done for all argument classes (the root class defining the commands, and all the command argument classes as well) 
+
+```C#
+   public class Commands 
+   {
+      [Command("copy", "c")]
+      [HelpText("Copies the source to the destination.")]
+      public CopyCommand Copy{ get; set; }
+
+      [Command("move", "m")]
+      [HelpText("Moves the given source to the destination.")]
+      public MoveCommand Move{ get; set; }
+
+      [Command("delete", "d")]
+      [HelpText("Deletes the given path.")]
+      public DeleteCommand Delete{ get; set; }
+
+      [Command("Help", "h" ,"?")]
+      [HelpText("Displays the help you are watching at the moment.", "None")]
+      public HelpCommand Help { get; set; }
+
+      [Option("Wait", "w")]
+      [HelpText("Waits for key press after the executed command has finished", "None")]
+      public bool Wait { get; set; }
+```
+
+Now start you application using one of the defined help command identifiers.
+> XCopyApp.exe -?
