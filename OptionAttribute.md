@@ -15,3 +15,5 @@ this would not make sense.
 Using this parameter with a value (even if the value is a boolean value) will cause an error. 
 
 > XCopyApp.exe -source:"C:\temp" -destination:"D:\temp" -overwriteexisting=true <img src="https://github.com/bramerdaniel/ConsoLovers/blob/master/src/Documentation/ErrorIcon.png" width="16" height="16" />
+
+For the other available attribute see teh [[argument attributes|ArgumentAttributes]] page
