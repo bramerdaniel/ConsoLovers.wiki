@@ -1,5 +1,5 @@
 # All ommand line attributes
-- [[ArgumentAttribute|WikiLink]]
+- [[ArgumentAttribute|CommandLineAttributes]]
 - OptionAttribute
 - IndexedArgumentAttribute
 - CommandAttribute
