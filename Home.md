@@ -5,3 +5,5 @@ As mentioned in the readme, the ConsoLovers.ConsoleToolkit is a set of tools to 
 [ConsoleApplicationManager](https://github.com/bramerdaniel/ConsoLovers/wiki/The-ConsoleApplicationManager-class)
 
 [CommandLineEngine](https://github.com/bramerdaniel/ConsoLovers/wiki/The-ConsoleApplicationManager-class)
+
+[CommandLineAttribute](https://github.com/bramerdaniel/ConsoLovers/wiki/CommandLineAttribute)
