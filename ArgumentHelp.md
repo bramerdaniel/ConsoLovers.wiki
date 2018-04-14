@@ -39,6 +39,7 @@ This looks typically something like this:
       [Option("Wait", "w")]
       [HelpText("Waits for key press after the executed command has finished", "None")]
       public bool Wait { get; set; }
+   }
 ```
 
 Now start you application using one of the defined help command identifiers.
