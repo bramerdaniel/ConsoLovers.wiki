@@ -2,6 +2,8 @@
 
 [[ConsoleApplicationManager|ConsoleApplicationManager]]
 
+[[CommandLineEngine|CommandLineEngine]]
+
 [[ArgumentAttributes|ArgumentAttributes]]
 - [[ArgumentAttribute|ArgumentAttribute]]
 - [[OptionAttribute|OptionAttribute]]
