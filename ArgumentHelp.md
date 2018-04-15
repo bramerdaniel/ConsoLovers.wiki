@@ -64,3 +64,7 @@ For getting the detailed help of an argument or the help of a command just apple
 The result would look like this:
 
 ![CopyCommandHelp](Images/CopyCommandHelp.png)
+
+If an argument of a command has specified a [[DetailedHelpText|DetailedHelpTextAttrubute]] you can even go one step further and call the help like this:
+
+> XCopyApp.exe -copy -sourcepath -?
