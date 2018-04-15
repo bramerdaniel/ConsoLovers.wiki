@@ -51,3 +51,16 @@ You should allready see a help like this.
 
 ![XCopyApplication](Images/SimpleHelp.png)
 
+# Help for command arguments
+
+If you are creaintg an application using commands, like wee did in the sample above, 
+if would of course be helpful to get support for a commads arguments as well.  
+Fortunately the console toolkit supports this as well. 
+
+For getting the detailed help of an argument or the help of a command just applend it in the help request.
+
+> XCopyApp.exe -copy -?
+
+The result would look like this:
+
+![CopyCommandHelp](Images/CopyCommandHelp.png)
