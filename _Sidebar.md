@@ -1,4 +1,6 @@
 - [[ConsoleApplication|ConsoleApplication]]
+   * [[Commands|Commands]]
+   * [[ErrorHandling|ErrorHandling]]
 
 - [[ConsoleApplicationManager|ConsoleApplicationManager]]
 
