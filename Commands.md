@@ -38,7 +38,7 @@ Now the application is ready to use the command with its defined identifiers.
 
 ### Usage 
 
-The usage of an application that is defining multiple commands looks like this:
+The usage of an application that is defining commands looks like this:
 
 > XCopyApp.exe -copy source="C:\temp" destination="D:\temp" 
 
