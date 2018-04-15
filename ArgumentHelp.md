@@ -65,7 +65,7 @@ The result would look like this:
 
 ![CopyCommandHelp](Images/CopyCommandHelp.png)
 
-If an argument of a command has specified a [[DetailedHelpText|DetailedHelpTextAttrubute]] you can even go one step further and call the help like this:
+If an argument of a command has specified a [[DetailedHelpText|DetailedHelpTextAttribute]] you can even go one step further and call the help like this:
 
 > XCopyApp.exe -copy -sourcefile -?
 
