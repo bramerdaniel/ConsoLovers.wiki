@@ -14,6 +14,6 @@ this would not make sense.
 **NOTE**:
 Using this parameter with a value (even if the value is a boolean value) will cause an error. 
 
-> XCopyApp.exe -source:"C:\temp" -destination:"D:\temp" -overwriteexisting=true <img src="https://github.com/bramerdaniel/ConsoLovers/blob/master/src/Documentation/ErrorIcon.png" width="16" height="16" />
+> XCopyApp.exe -source:"C:\temp" -destination:"D:\temp" -overwriteexisting=true ![](Images/ErrorIcon.png "The -overwriteexisting=true will cause an error")
 
 For the other available attributes see the [[argument attributes|ArgumentAttributes]] page
