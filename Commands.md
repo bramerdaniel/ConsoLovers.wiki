@@ -6,9 +6,10 @@ Working with commands makes the written code much cleaner because every commad d
 
 ### Implementation
 
-1. Create a command class that implements the ICommand or ICommand&lt;T&gt; interface. I personally allways use a naming convetion. 
+1. Create a command class that implements the ICommand or ICommand&lt;T&gt; interface. I personally always use the following naming convetion:
+
  - The command class ends with 'Command' 
- - The argument class has the same name ending with 'Args'.
+ - The argument class is named &lt;CommandName&gt; + Args.
  
 ``` C#
 public class DeleteCommand : ICommand<DeleteCommandArgs>
@@ -33,6 +34,7 @@ public class DeleteCommandArgs
 [Command("detete", "d")]
 public DeleteCommand Detete { get; set; }
 ``` 
+Now the application is ready to use the command with its defined identifiers.
 
 ### Usage 
 
@@ -46,6 +48,6 @@ Asuming that the 'copy command' has set its `IsDefaultCommand` property to true,
 
 > XCopyApp.exe source="C:\temp" destination="D:\temp"
 
-
-
-For the other available attributes see the [[argument attributes|ArgumentAttributes]] page
+### Help
+The usage of commands makes the itegrated help system even more powerfull that with arguments only.  
+See [[argument help page |ArgumentHelp]] for more details.
