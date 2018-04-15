@@ -1,1 +1,1 @@
-[[Home|Home]] | [Nuget](https://www.nuget.org/packages/ConsoLovers.ConsoleToolkit.Core/) | | Copyright © 2017-2018 ConsoLovers
+[[Home|Home]] | [Nuget](https://www.nuget.org/packages/ConsoLovers.ConsoleToolkit.Core/) | Copyright © 2017-2018 ConsoLovers
