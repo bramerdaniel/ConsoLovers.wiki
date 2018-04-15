@@ -20,3 +20,4 @@
 
 ### ConsoleToolkit
 - [[ConsoleMenu|ConsoleMenu]]
+- [[InputBox|InputBox]]
