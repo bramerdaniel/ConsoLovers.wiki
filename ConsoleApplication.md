@@ -1,3 +1,4 @@
+<a name="top" />
 The 'ConsoleApplication&lt;T&gt;' class is the class you should use as base class for your application logic where T is the type of the class that contain the definitions of the command line arguments, your application supports.
 
 So let's asume we want to create an application that can perform some basic file operations like the 'xcopy' program can.
@@ -58,7 +59,9 @@ The minimal definition of the 'XCopyArguments' class would look like this:
       public string Destination { get; set; }
    }
 ```
-For more details about the available attributes that can be used see the [[argument attributes page|ArgumentAttributes]]. 
+For more details about the available attributes that can be used see the [[argument attributes page|ArgumentAttributes]].
+
+Back to [top](#top) 
  - Run the application (comming soon)
  - Using commands + default command (comming soon)
  - Creating a command line argument help  (comming soon)
