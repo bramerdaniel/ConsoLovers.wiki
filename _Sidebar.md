@@ -12,4 +12,5 @@
    + [[HelpTextAttribute|HelpTextAttribute]]
 
 - [[ArgumentHelp|ArgumentHelp]]
+   + [[IHelpProvider|IHelpProvider]]
 
