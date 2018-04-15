@@ -49,5 +49,5 @@ Now start you application using one of the defined help command identifiers.
 
 You should allready see a help like this.
 
-![XCopyApplication](https://github.com/bramerdaniel/ConsoLovers/blob/master/src/Documentation/SimpleHelp.png)
+![XCopyApplication](Images/SimpleHelp.png)
 
