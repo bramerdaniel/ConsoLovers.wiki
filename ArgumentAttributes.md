@@ -8,6 +8,6 @@ All of them can be used to decorate a property (normal fields are not supported)
 - [[Command|CommandAttribute]]
 
 Additionally there are some attributes that can be used to modify the behavior of the toolkit when is processes one of the defined arguments. The listed attributes are used for an automatic help genetation and validation.
-- HelpTextAttribute
-- DetailedHelpTextAttribute
-- ArgumentValidatorAttribute
+- [[HelpTextAttribute|HelpTextAttribute]]
+- [[DetailedHelpTextAttribute|DetailedHelpTextAttribute]]
+- [[ArgumentValidatorAttribute|ArgumentValidatorAttribute]]
