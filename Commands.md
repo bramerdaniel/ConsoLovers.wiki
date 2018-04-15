@@ -28,7 +28,23 @@ public class DeleteCommandArgs
 }
 ``` 
 2. Create a property of this class in your application arguments and apply the [[CommandAttribute|CommandAttribute]] to it.
+
+``` C#
+[Command("detete", "d")]
+public DeleteCommand Detete { get; set; }
+``` 
+
 ### Usage 
+
+The usage of an application that is defining multiple commands looks like this:
+
+> XCopyApp.exe -copy source="C:\temp" destination="D:\temp" 
+
+> XCopyApp.exe -delete path="C:\temp" 
+
+Asuming that the 'copy command' has set its `IsDefaultCommand` property to true, you could also use it like 
+
+> XCopyApp.exe source="C:\temp" destination="D:\temp"
 
 
 
