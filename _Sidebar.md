@@ -1,3 +1,4 @@
+### ConsoleToolkit.Core
 - [[ConsoleApplication|ConsoleApplication]]
    * [[Commands|Commands]]
    * [[ErrorHandling|ErrorHandling]]
@@ -12,7 +13,11 @@
    * [[IndexedArgumentAttribute|IndexedArgumentAttribute]]
    * [[CommandAttribute|CommandAttribute]]
    * [[HelpTextAttribute|HelpTextAttribute]]
+   * [[DetailedHelpTextAttribute|DetailedHelpTextAttribute]]
 
 - [[ArgumentHelp|ArgumentHelp]]
    * [[IHelpProvider|IHelpProvider]]
 
+### ConsoleToolkit
+- [[ConsoleMenu|ConsoleMenu]]
+- [[InputBox|InputBox]]

@@ -53,8 +53,8 @@ You should allready see a help like this.
 
 # Help for command arguments
 
-If you are creaintg an application using commands, like wee did in the sample above, 
-if would of course be helpful to get support for a commads arguments as well.  
+If you are creating an application using commands, like we did in the sample above, 
+it would of course be helpful to get support for the arguments of e.g. the copy command as well.  
 Fortunately the console toolkit supports this as well. 
 
 For getting the detailed help of an argument or the help of a command just applend it in the help request.
