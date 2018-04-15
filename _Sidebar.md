@@ -9,6 +9,7 @@
    + [[OptionAttribute|OptionAttribute]]
    + [[IndexedArgumentAttribute|IndexedArgumentAttribute]]
    + [[CommandAttribute|CommandAttribute]]
+   + [[HelpTextAttribute|HelpTextAttribute]]
 
 - [[ArgumentHelp|ArgumentHelp]]
 
