@@ -67,4 +67,6 @@ The result would look like this:
 
 If an argument of a command has specified a [[DetailedHelpText|DetailedHelpTextAttrubute]] you can even go one step further and call the help like this:
 
-> XCopyApp.exe -copy -sourcepath -?
+> XCopyApp.exe -copy -sourcefile -?
+
+This would display the content of the detailed help text.
