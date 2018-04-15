@@ -61,9 +61,13 @@ The minimal definition of the 'XCopyArguments' class would look like this:
 ```
 For more details about the available attributes that can be used see the [[argument attributes page|ArgumentAttributes]].
 
+But what comes next ? Check out one of the following toppics:
+
+ - [[Configure and run the application using the ConsoleApplicationManager|ConsoleApplicationManager]] 
+ - [[Better separation of concerns by using Commands|Commands]]
+ - [[Support for automatic argument help generation|ArgumentHelp]]
+ - [[Error handling|ErrorHandling]]
+
 Back to [top](#top) 
- - Run the application (comming soon)
- - Using commands + default command (comming soon)
- - Creating a command line argument help  (comming soon)
- - Error handling  (comming soon)
+
 
