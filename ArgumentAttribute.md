@@ -1,5 +1,3 @@
-### The ArgumentAttribute
-
 Decorating a property with the ArgumentAttribute looks like this.
 ``` C#
       [Argument("DestinationFile", "d", Required = true)]
