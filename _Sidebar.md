@@ -12,7 +12,8 @@
    * [[CommandAttribute|CommandAttribute]]
    * [[HelpTextAttribute|HelpTextAttribute]]
    * [[DetailedHelpTextAttribute|DetailedHelpTextAttribute]]
-
+   * [[ArgumentValidatorAttribute|ArgumentValidatorAttribute]]
+   
 - **[[ArgumentHelp|ArgumentHelp]]**
    * [[IHelpProvider|IHelpProvider]]
 
