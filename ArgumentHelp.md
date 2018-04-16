@@ -1,5 +1,3 @@
-# Command line arguments help
-
 In most of the cases, a consle application that takes arguments would benefit from a help.
 Even if you are the author of the application, remembering the name and meaning of the parameters seams impossible for me.
 
