@@ -9,5 +9,9 @@ In case of a command parameter
 
 > XCopyApplication.exe -copy -destinationfile -?
 
+This would look like
+
+![DetailedHelpText](Images/DetailedHelpText.png)
+
 **NOTE**  
 If no `DetailedHelpTextAttribute `is specified for a parameter, the normal help text gets displayed.
