@@ -1,14 +1,14 @@
-[[Home|Home]]
+**[[Home|Home]]**
 #### ConsoleToolkit.Core
-- [[ConsoleApplication|ConsoleApplication]]
+- **[[ConsoleApplication|ConsoleApplication]]**
    * [[Commands|Commands]]
    * [[ErrorHandling|ErrorHandling]]
 
-- [[ConsoleApplicationManager|ConsoleApplicationManager]]
+- **[[ConsoleApplicationManager|ConsoleApplicationManager]]**
 
-- [[CommandLineEngine|CommandLineEngine]]
+- **[[CommandLineEngine|CommandLineEngine]]**
 
-- [[ArgumentAttributes|ArgumentAttributes]]
+- **[[ArgumentAttributes|ArgumentAttributes]]**
    * [[ArgumentAttribute|ArgumentAttribute]]
    * [[OptionAttribute|OptionAttribute]]
    * [[IndexedArgumentAttribute|IndexedArgumentAttribute]]
@@ -16,10 +16,10 @@
    * [[HelpTextAttribute|HelpTextAttribute]]
    * [[DetailedHelpTextAttribute|DetailedHelpTextAttribute]]
 
-- [[ArgumentHelp|ArgumentHelp]]
+- **[[ArgumentHelp|ArgumentHelp]]**
    * [[IHelpProvider|IHelpProvider]]
 
 #### ConsoleToolkit
-- [[ConsoleMenu|ConsoleMenu]]
-- [[InputBox|InputBox]]
+- **[[ConsoleMenu|ConsoleMenu]]**
+- **[[InputBox|InputBox]]**
 - [[Version 4.0|Version4.0]]
