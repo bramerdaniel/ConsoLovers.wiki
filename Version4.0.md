@@ -1,0 +1,6 @@
+There is no real documentation for the ConsoLovers.Toolkit in version 4.0 available because it is not required.
+There were no significant changes from version ConsoLovers.Toolkit V4.0 to ConsoLovers.Toolkit.Core V1.0
+
+Here is just a list of changes that were done to clean the code a little bit and should be mentioned.
+
+ - The ConsoleApplicationWith
