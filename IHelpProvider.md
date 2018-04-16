@@ -1,4 +1,4 @@
-##The IHelpProvider
+## The IHelpProvider
 
 The IHelpProvider is can be used to customize the look of the help or even to generate your own one.
 There is an already exising implementation, the `TypeHelpProvider` that will in most case be enought to derive from.
