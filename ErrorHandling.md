@@ -1,5 +1,3 @@
-# Error handling
-
 If your application logic throws an exception e.g. during the execution of a command the application will crash as well.  
 To make the error handling a bit more comfortable there is a simple exception handling supported by the toolkit.
 
