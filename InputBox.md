@@ -1,5 +1,3 @@
-### InputBox
-
 The InputBox class can be used to get user input from the console.   
 The first constructor parameter is the 'label' that is displayed to the user, to indicate what kind of input is expected.
 
