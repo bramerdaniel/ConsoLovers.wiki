@@ -1,5 +1,5 @@
 <a name="top" />
-The 'ConsoleApplication&lt;T&gt;' class is the class you should use as base class for your application logic where T is the type of the class that contain the definitions of the command line arguments, your application supports.
+The `ConsoleApplication&lt;T&gt;` class is the class you should use as base class for your application logic where T is the type of the class that contain the definitions of the command line arguments, your application supports.
 
 So let's asume we want to create an application that can perform some basic file operations like the 'xcopy' program can.
 The operations are copy, move and delete.
