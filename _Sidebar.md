@@ -1,4 +1,5 @@
-### ConsoleToolkit.Core
+[[Home|Home]]
+#### ConsoleToolkit.Core
 - [[ConsoleApplication|ConsoleApplication]]
    * [[Commands|Commands]]
    * [[ErrorHandling|ErrorHandling]]
@@ -18,6 +19,6 @@
 - [[ArgumentHelp|ArgumentHelp]]
    * [[IHelpProvider|IHelpProvider]]
 
-### ConsoleToolkit
+#### ConsoleToolkit
 - [[ConsoleMenu|ConsoleMenu]]
 - [[InputBox|InputBox]]
