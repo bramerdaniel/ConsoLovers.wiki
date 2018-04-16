@@ -3,7 +3,7 @@ Decorating a property with the OptionAttribute looks like this.
       [Option("OverwriteExisting", "x")]
       public bool OverwriteExisting { get; set; }
 ``` 
-Whate the OptionAttribute defines is more a boolean flag that a parameter.
+What the OptionAttribute defines is more a boolean flag that a parameter.
 Unlike ArgumentAttributes an OptionAttribute must be of type bool and can not have a default value, because
 this would not make sense.
 
