@@ -1,5 +1,3 @@
-# Commands
- 
 ### Why should you use commands
 
 Working with commands makes the written code much cleaner because every commad does only get the arguments it cares about  and the dependencies it realy requires. This is the reason why you autmatically get a better separation of concerns.
