@@ -1,0 +1,1 @@
+Specify a typ that implements the ... interface
