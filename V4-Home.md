@@ -10,7 +10,7 @@ The [ConsoLovers.Toolkit.Core](https://www.nuget.org/packages/ConsoLovers.Consol
 ## [The ConsoLovers.Toolkit.Core](https://www.nuget.org/packages/ConsoLovers.ConsoleToolkit.Core/)
 
 For parsing command line arguments and impementing your application logic there are some helpfull classes. 
- - [[ConsoleApplicationManager|ConsoleApplicationManager]]
+ - [[ConsoleApplicationManager|V4-ConsoleApplicationManager]]
  - [[ConsoleApplication|ConsoleApplication]]
  - [[CommandLineEngine|CommandLineEngine]]
  - [[ArgumentAttributes|ArgumentAttributes]]

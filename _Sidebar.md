@@ -25,7 +25,7 @@
 - **[[ConsoleApplication|ConsoleApplication]]**
    * [[Commands|Commands]]
    * [[ErrorHandling|ErrorHandling]]
-- **[[ConsoleApplicationManager|ConsoleApplicationManager]]**
+- **[[ConsoleApplicationManager|V4-ConsoleApplicationManager]]**
 
 #### Older versions
 - **[[Version 4.0|Version4.0]]**

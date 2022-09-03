@@ -63,7 +63,7 @@ For more details about the available attributes that can be used see the [[argum
 
 But what comes next ? Check out one of the following toppics:
 
- - [[Configure and run the application using the ConsoleApplicationManager|ConsoleApplicationManager]] 
+ - [[Configure and run the application using the ConsoleApplicationManager|V4-ConsoleApplicationManager]] 
  - [[Better separation of concerns by using Commands|Commands]]
  - [[Support for automatic argument help generation|ArgumentHelp]]
  - [[Error handling|ErrorHandling]]
