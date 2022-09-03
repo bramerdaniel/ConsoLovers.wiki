@@ -1,11 +1,11 @@
 ```C#
-   public interface IApplicationBuilder<T> : IDependencyInjectionAbstraction<IApplicationBuilder<T>>
-      where T : class
-   {
-      IConsoleApplication<T> Build();
+public interface IApplicationBuilder<T> : IDependencyInjectionAbstraction<IApplicationBuilder<T>>
+   where T : class
+{
+   IConsoleApplication<T> Build();
 
-      IApplicationBuilder<T> UseServiceCollection(IServiceCollection collection);
-   }
+   IApplicationBuilder<T> UseServiceCollection(IServiceCollection collection);
+}
 ```
 
 ```C#
