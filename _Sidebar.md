@@ -2,15 +2,13 @@
 #### ConsoleToolkit.Core
 
 - **[[ArgumentAttributes|ArgumentAttributes]]**
-
    * [[CommandAttribute|CommandAttribute]]
    * [[ArgumentAttribute|ArgumentAttribute]]
    * [[OptionAttribute|OptionAttribute]]
-
    * [[HelpTextAttribute|HelpTextAttribute]]
    * [[DetailedHelpTextAttribute|DetailedHelpTextAttribute]]
    * [[ArgumentValidation|ArgumentValidatorAttribute]]
-   
+
 - **[[ArgumentHelp|ArgumentHelp]]**
    * [[IHelpProvider|IHelpProvider]]
 
