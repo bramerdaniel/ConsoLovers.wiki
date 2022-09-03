@@ -1,7 +1,7 @@
 **[[Home|Home]]**
-#### ConsoleToolkit & ConsoleToolkit.Core
+#### ConsoleToolkit and ConsoleToolkit.Core
 - **[[ConsoleApplication|ConsoleApplication Version 5.0.0]]**
-   * [[ApplicationBuilder<T>|ApplicationBuilder Version 5.0.0]]
+   * [[ApplicationBuilder|ApplicationBuilder Version 5.0.0]]
 - **[[ArgumentAttributes|ArgumentAttributes]]**
    * [[CommandAttribute|CommandAttribute]]
    * [[ArgumentAttribute|ArgumentAttribute]]
