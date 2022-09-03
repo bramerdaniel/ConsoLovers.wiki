@@ -2,10 +2,11 @@
 #### ConsoleToolkit.Core
 
 - **[[ArgumentAttributes|ArgumentAttributes]]**
+
+   * [[CommandAttribute|CommandAttribute]]
    * [[ArgumentAttribute|ArgumentAttribute]]
    * [[OptionAttribute|OptionAttribute]]
-   * [[IndexedArgumentAttribute|IndexedArgumentAttribute]]
-   * [[CommandAttribute|CommandAttribute]]
+
    * [[HelpTextAttribute|HelpTextAttribute]]
    * [[DetailedHelpTextAttribute|DetailedHelpTextAttribute]]
    * [[ArgumentValidation|ArgumentValidatorAttribute]]
@@ -25,5 +26,13 @@
    * [[ErrorHandling|ErrorHandling]]
 - **[[ConsoleApplicationManager|V4-ConsoleApplicationManager]]**
 - **[[CommandLineEngine|CommandLineEngine]]**
+- **[[ArgumentAttributes|ArgumentAttributes]]**
+   * [[ArgumentAttribute|ArgumentAttribute]]
+   * [[OptionAttribute|OptionAttribute]]
+   * [[IndexedArgumentAttribute|IndexedArgumentAttribute]]
+   * [[CommandAttribute|CommandAttribute]]
+   * [[HelpTextAttribute|HelpTextAttribute]]
+   * [[DetailedHelpTextAttribute|DetailedHelpTextAttribute]]
+   * [[ArgumentValidation|ArgumentValidatorAttribute]]
 
 
