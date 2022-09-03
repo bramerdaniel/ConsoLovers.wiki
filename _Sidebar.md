@@ -1,9 +1,7 @@
 **[[Home|Home]]**
 #### ConsoleToolkit.Core
-- **[[ConsoleApplication|ConsoleApplication]]**
-   * [[Commands|Commands]]
-   * [[ErrorHandling|ErrorHandling]]
-- **[[ConsoleApplicationManager|ConsoleApplicationManager]]**
+
+
 - **[[CommandLineEngine|CommandLineEngine]]**
 - **[[ArgumentAttributes|ArgumentAttributes]]**
    * [[ArgumentAttribute|ArgumentAttribute]]
@@ -24,6 +22,10 @@
 
 #### ConsoleToolkit.Core Version 4.0.0
 - **[[Home|V4-Home]]**
+- **[[ConsoleApplication|ConsoleApplication]]**
+   * [[Commands|Commands]]
+   * [[ErrorHandling|ErrorHandling]]
+- **[[ConsoleApplicationManager|ConsoleApplicationManager]]**
 
 #### Older versions
 - **[[Version 4.0|Version4.0]]**
