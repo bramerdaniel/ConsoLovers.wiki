@@ -1,3 +1,6 @@
+The IApplicationBuilder<T> is interface for configuring the services or extension points of your application.
+
+
 ```C#
 public interface IApplicationBuilder<T> : IDependencyInjectionAbstraction<IApplicationBuilder<T>>
    where T : class
