@@ -26,6 +26,4 @@
 - **[[ConsoleApplicationManager|V4-ConsoleApplicationManager]]**
 - **[[CommandLineEngine|CommandLineEngine]]**
 
-#### Older versions
-- **[[Version 4.0|Version4.0]]**
 
