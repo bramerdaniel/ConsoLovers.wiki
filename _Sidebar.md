@@ -1,8 +1,6 @@
 **[[Home|Home]]**
 #### ConsoleToolkit.Core
 
-
-- **[[CommandLineEngine|CommandLineEngine]]**
 - **[[ArgumentAttributes|ArgumentAttributes]]**
    * [[ArgumentAttribute|ArgumentAttribute]]
    * [[OptionAttribute|OptionAttribute]]
@@ -26,6 +24,7 @@
    * [[Commands|Commands]]
    * [[ErrorHandling|ErrorHandling]]
 - **[[ConsoleApplicationManager|V4-ConsoleApplicationManager]]**
+- **[[CommandLineEngine|CommandLineEngine]]**
 
 #### Older versions
 - **[[Version 4.0|Version4.0]]**
