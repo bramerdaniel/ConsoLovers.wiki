@@ -5,7 +5,7 @@
          .Run();
    }
 
-   internal class ApplicationArguments
+   internal class MyArgs
    {
       [Argument("path", "p")]
       internal string Path { get; set; }
