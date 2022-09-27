@@ -22,8 +22,6 @@ The `CustomArgs` class is the class that represent the arguments of your applica
 
       [Option("Wait", "w")]
       internal bool Wait { get; set; }
-
-      #endregion
    }
 ```
 ### The application logic
