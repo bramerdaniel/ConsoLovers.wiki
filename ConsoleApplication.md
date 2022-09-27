@@ -6,16 +6,16 @@ You use it to configure and lauch your application.
 ```C#
 public static async Task Main()
 {
-   await ConsoleApplication.WithArguments<MyArgs>()
+   await ConsoleApplication.WithArguments<CustomArgs>()
       .UseApplicationLogic(typeof(CustomLogic))
       .RunAsync();
 }
 ```
 
-The `MyArgs` class is the class that represent the arguments of your application.
+The `CustomArgs` class is the class that represent the arguments of your application.
 
 ```C#
-   internal class MyArgs
+   internal class CustomArgs
    {
       [Argument("path", "p")]
       internal string Path { get; set; }
@@ -32,9 +32,9 @@ The `CustomLogic` is an implementation of the IApplicationLogic<T> interface, an
 when your application is **called without a command**.
 
 ```C#
-internal class CustomLogic : IApplicationLogic<MyArgs>
+internal class CustomLogic : IApplicationLogic<CustomArgs>
 {
-   public async Task ExecuteAsync(MyArgs arguments, CancellationToken cancellationToken)
+   public async Task ExecuteAsync(CustomArgsarguments, CancellationToken cancellationToken)
    {
       // do something with the parameters
       await ProcessFileAsync(arguments.Path);
