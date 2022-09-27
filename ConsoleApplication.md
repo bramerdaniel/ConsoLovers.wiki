@@ -4,11 +4,12 @@ The ConsoleApplication class is the start for every application using the ConsoL
 You use it to configure and lauch your application.
 
 ```C#
-   static void Main()
-   {
-      var application = ConsoleApplication.WithArguments<MyArgs>()
-         .Run();
-   }
+public static async Task Main()
+{
+   await ConsoleApplication.WithArguments<MyArgs>()
+      .UseApplicationLogic(typeof(CustomLogic))
+      .RunAsync();
+}
 ```
 The `MyArgs` class is the class that represent the arguments of your application.
 
