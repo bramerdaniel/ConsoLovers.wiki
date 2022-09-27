@@ -23,7 +23,6 @@
 - **[[ConsoleApplication|ConsoleApplication]]**
    * [[Commands|Commands]]
    * [[ErrorHandling|ErrorHandling]]
-- **[[ConsoleApplicationManager|V4-ConsoleApplicationManager]]**
 - **[[CommandLineEngine|CommandLineEngine]]**
 - **[[ArgumentAttributes|ArgumentAttributes]]**
    * [[ArgumentAttribute|ArgumentAttribute]]
