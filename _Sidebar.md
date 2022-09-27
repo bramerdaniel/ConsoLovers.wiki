@@ -20,9 +20,6 @@
 
 #### ConsoleToolkit.Core Version 4.0.0
 - **[[Home|V4-Home]]**
-- **[[ConsoleApplication|ConsoleApplication]]**
-   * [[Commands|Commands]]
-   * [[ErrorHandling|ErrorHandling]]
 - **[[CommandLineEngine|CommandLineEngine]]**
 - **[[ArgumentAttributes|ArgumentAttributes]]**
    * [[ArgumentAttribute|ArgumentAttribute]]
