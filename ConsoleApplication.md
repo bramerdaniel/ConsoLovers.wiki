@@ -34,7 +34,7 @@ when your application is **called without a command**.
 ```C#
 internal class CustomLogic : IApplicationLogic<CustomArgs>
 {
-   public async Task ExecuteAsync(CustomArgsarguments, CancellationToken cancellationToken)
+   public async Task ExecuteAsync(CustomArgs arguments, CancellationToken cancellationToken)
    {
       // do something with the parameters
       await ProcessFileAsync(arguments.Path);
