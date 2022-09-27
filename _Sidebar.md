@@ -7,7 +7,6 @@
 - **[[ArgumentAttributes|ArgumentAttributes]]**
    * [[ArgumentAttribute|ArgumentAttribute]]
    * [[OptionAttribute|OptionAttribute]]
-   * [[IndexedArgumentAttribute|IndexedArgumentAttribute]]
    * [[CommandAttribute|CommandAttribute]]
    * [[HelpTextAttribute|HelpTextAttribute]]
    * [[DetailedHelpTextAttribute|DetailedHelpTextAttribute]]
