@@ -1,4 +1,4 @@
-# Welcome to the ConsoLovers wiki for version 4.0.0!
+# Welcome to the ConsoLovers wiki!
 
 As mentioned in the readme, the ConsoLovers.ConsoleToolkit is a set of tools to speed up and simplify the work of creating a console application. Let's take a closer look on it's funtions.
 
