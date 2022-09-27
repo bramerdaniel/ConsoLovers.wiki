@@ -10,17 +10,11 @@ You use it to configure and lauch your application.
          .Run();
    }
 ```
-The MyArgs class is the class that represent the arguments of your application.
+The `MyArgs` class is the class that represent the arguments of your application.
 
 
 
 ```C#
-   static void Main()
-   {
-      var application = ConsoleApplication.WithArguments<MyArgs>()
-         .Run();
-   }
-
    internal class MyArgs
    {
       [Argument("path", "p")]
