@@ -1,5 +1,5 @@
 #### ConsoleToolkit.Core
-- **[[Home|V4-Home]]**
+- **[[Home|Home]]**
 - **[[ArgumentAttributes|ArgumentAttributes]]**
    * [[ArgumentAttribute|ArgumentAttribute]]
    * [[OptionAttribute|OptionAttribute]]
