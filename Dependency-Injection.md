@@ -1,6 +1,21 @@
 The Consolovers.Toolkit is fully relying on depenceny injection for every object it creates during the execution process.
 This means every class you define (including Arguments, Command, Service and so on) is able to get services injected in the constructor.
 
+```C#
+internal class CustomArgs
+{
+   public CustomArgs(IConsole console)
+   {
+      Console = console ?? throw new ArgumentNullException(nameof(console));
+   }
+
+   public IConsole Console { get; }
+
+   [Argument("path", "p")]
+   internal string Path { get; set; }
+}
+
+```
 ## Adding custom services
 
 Adding a custom service has to be done during the configuration phase of the application. 
