@@ -21,3 +21,9 @@ public interface IDependencyInjectionAbstraction<out T>
    T UseServiceProviderFactory<TContainerBuilder>(IServiceProviderFactory<TContainerBuilder> factory);
 }
 ```
+
+You get the application builder by calling the ConsoleApplication.WithArguments method.
+
+```C#
+      var applicationBuilder = ConsoleApplication.WithArguments<CustomArgs>();
+```
