@@ -69,6 +69,9 @@ To make this possible , the definition of the 'TheArguments' class musst provide
                                        // usage in call => -WaitForKey or -w
    }
 ```
+
+# The `ConsoleApplication&lt;T&gt;`
+
 <a name="top" />
 The `ConsoleApplication&lt;T&gt;` class is the class you should use as base class for your application logic where T is the type of the class that contain the definitions of the command line arguments, your application supports.
 
