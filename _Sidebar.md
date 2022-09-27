@@ -1,7 +1,7 @@
 **[[Home|Home]]**
 #### ConsoleToolkit and ConsoleToolkit.Core
 - **[[ConsoleApplication|ConsoleApplication]]**
-   * [[ApplicationBuilder|ApplicationBuilder]]
+- **[[ApplicationBuilder|ApplicationBuilder]]**
    * [[ArgumentAttributes|ArgumentAttributes]]
 
    * [[CommandAttribute|CommandAttribute]]
