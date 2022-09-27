@@ -22,7 +22,7 @@ The `MyArgs` class is the class that represent the arguments of your application
       internal string Path { get; set; }
 
       [Option("Wait", "w")]
-      public bool Wait { get; set; }
+      internal bool Wait { get; set; }
 
       #endregion
    }
