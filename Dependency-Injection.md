@@ -23,10 +23,10 @@ However, if you like one specific container, you can use your own.
 Just call the `UseServiceProviderFactory` method on the `IApplicationBuilder<T>` class,
 and provide your ServiceProviderFactory.
  
-This is the microsoft way, and ASP.NET Core does it this way to, 
-that is why you shoudl find factoy packages for the most used DI-Containers.
+This is the microsoft way, and ASP.NET Core does it this way to. 
+That is why you should find factoy packages for the most used DI-Containers.
 
-See the sample for Autofac below.
+The code below shows the usage of the package [Autofac.Extensions.DependencyInjection](https://www.nuget.org/packages/Autofac.Extensions.DependencyInjection).
 
 ```C#
 public static async Task Main()
