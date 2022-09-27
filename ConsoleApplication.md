@@ -14,7 +14,8 @@ public static async Task Main()
 
 ## The application arguments
 
-The `CustomArgs` class is the class that represent the arguments of your application.
+The `CustomArgs` class is the class that represent the arguments of your application. 
+
 
 ```C#
    internal class CustomArgs
@@ -26,6 +27,10 @@ The `CustomArgs` class is the class that represent the arguments of your applica
       internal bool Wait { get; set; }
    }
 ```
+This is the only thing you have to do to setup your command line argumens. 
+The toolkit will parse the passed arguments, and map them to an instance of your argument class.
+During the execution, this instance will be passed to the processing component.
+
 ## The application logic
 
 The `CustomLogic` is an implementation of the IApplicationLogic<T> interface, and it will be executed 
