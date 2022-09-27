@@ -1,3 +1,5 @@
+![icon](https://github.com/bramerdaniel/ConsoLovers/blob/e15b296f30dd7f7c088ce51a54e629cabb035dc2/src/Extension/ConsoLovers.Extension/Icon.ico)
+
 #### ConsoleToolkit.Core
 - **[[Home|Home]]**
 - **[[ConsoleApplication|ConsoleApplication]]**
