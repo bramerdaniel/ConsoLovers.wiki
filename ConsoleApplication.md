@@ -1,4 +1,4 @@
-# The ConsoleApplication class
+## Start the application execution
 
 The ConsoleApplication class is the start for every application using the ConsoLovers.Toolkit.Core infrastructure.
 You use it to configure and lauch your application.
@@ -12,6 +12,8 @@ public static async Task Main()
 }
 ```
 
+## The application arguments
+
 The `CustomArgs` class is the class that represent the arguments of your application.
 
 ```C#
@@ -24,7 +26,7 @@ The `CustomArgs` class is the class that represent the arguments of your applica
       internal bool Wait { get; set; }
    }
 ```
-### The application logic
+## The application logic
 
 The `CustomLogic` is an implementation of the IApplicationLogic<T> interface, and it will be executed 
 when your application is **called without a command**.
@@ -40,4 +42,4 @@ internal class CustomLogic : IApplicationLogic<CustomArgs>
 }
 ```
 
-### Inline application logic
+## Inline application logic
