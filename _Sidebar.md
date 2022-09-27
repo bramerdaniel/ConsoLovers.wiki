@@ -2,7 +2,8 @@
 #### ConsoleToolkit and ConsoleToolkit.Core
 - **[[ConsoleApplication|ConsoleApplication]]**
    * [[ApplicationBuilder|ApplicationBuilder]]
-- **[[ArgumentAttributes|ArgumentAttributes]]**
+   * [[ArgumentAttributes|ArgumentAttributes]]
+
    * [[CommandAttribute|CommandAttribute]]
    * [[ArgumentAttribute|ArgumentAttribute]]
    * [[OptionAttribute|OptionAttribute]]
