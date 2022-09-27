@@ -11,9 +11,23 @@ public static async Task Main()
       .RunAsync();
 }
 ```
+
 The `MyArgs` class is the class that represent the arguments of your application.
 
+```C#
+   internal class MyArgs
+   {
+      [Argument("path", "p")]
+      internal string Path { get; set; }
 
+      [Option("Wait", "w")]
+      internal bool Wait { get; set; }
+
+      #endregion
+   }
+```
+The `CustomLogic` is an implementation of the IApplicationLogic<T> interface, and it will be executed 
+when your application is **called without a command**.
 
 ```C#
    internal class MyArgs
