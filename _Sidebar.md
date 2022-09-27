@@ -3,6 +3,7 @@
 #### ConsoleToolkit.Core
 - **[[Home|Home]]**
 - **[[ConsoleApplication|ConsoleApplication]]**
+   * [[ApplicationBuilder|ApplicationBuilder]]
 - **[[Dependency injection|Dependency Injection]]**
 - **[[ArgumentAttributes|ArgumentAttributes]]**
    * [[ArgumentAttribute|ArgumentAttribute]]
