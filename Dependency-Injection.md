@@ -20,7 +20,7 @@ The `AddService` method passes you the `IServiceCollection` for adding your requ
 The toolkit ships with an own simple DI-Container, that is sufficient for most simple usecases.
 However, if you like one specific container, you can use your own.
 
-Just call the UseServiceProviderFactory method on the IApplicationBuilder<T> class,
+Just call the `UseServiceProviderFactory` method on the `IApplicationBuilder<T>` class,
 and provide your ServiceProviderFactory.
  
 This is the microsoft way, and ASP.NET Core does it this way to, 
