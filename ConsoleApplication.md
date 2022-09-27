@@ -30,14 +30,12 @@ The `CustomLogic` is an implementation of the IApplicationLogic<T> interface, an
 when your application is **called without a command**.
 
 ```C#
-   internal class MyArgs
+internal class CustomLogic : IApplicationLogic<MyArgs>
+{
+   public async Task ExecuteAsync(MyArgs arguments, CancellationToken cancellationToken)
    {
-      [Argument("path", "p")]
-      internal string Path { get; set; }
-
-      [Option("Wait", "w")]
-      internal bool Wait { get; set; }
-
-      #endregion
+      // do something with the parameters
+      await ProcessFileAsync(arguments.Path);
    }
+}
 ```
