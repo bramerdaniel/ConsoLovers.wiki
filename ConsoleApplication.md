@@ -26,6 +26,8 @@ The `MyArgs` class is the class that represent the arguments of your application
       #endregion
    }
 ```
+### The application logic
+
 The `CustomLogic` is an implementation of the IApplicationLogic<T> interface, and it will be executed 
 when your application is **called without a command**.
 
@@ -39,3 +41,5 @@ internal class CustomLogic : IApplicationLogic<MyArgs>
    }
 }
 ```
+
+### Inline application logic
