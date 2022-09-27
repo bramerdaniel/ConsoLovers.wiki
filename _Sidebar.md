@@ -1,19 +1,13 @@
-**[[Home|Home]]**
-#### ConsoleToolkit and ConsoleToolkit.Core
-- **[[ConsoleApplication|ConsoleApplication]]**
-- **[[ApplicationBuilder|ApplicationBuilder]]**
-   * [[ArgumentAttributes|ArgumentAttributes]]
-
-   * [[CommandAttribute|CommandAttribute]]
+#### ConsoleToolkit.Core
+- **[[Home|V4-Home]]**
+- **[[ArgumentAttributes|ArgumentAttributes]]**
    * [[ArgumentAttribute|ArgumentAttribute]]
    * [[OptionAttribute|OptionAttribute]]
+   * [[IndexedArgumentAttribute|IndexedArgumentAttribute]]
+   * [[CommandAttribute|CommandAttribute]]
    * [[HelpTextAttribute|HelpTextAttribute]]
    * [[DetailedHelpTextAttribute|DetailedHelpTextAttribute]]
    * [[ArgumentValidation|ArgumentValidatorAttribute]]
-
-- **[[ArgumentHelp|ArgumentHelp]]**
-   * [[IHelpProvider|IHelpProvider]]
-
 #### ConsoleToolkit
 - **[[ConsoleMenu|ConsoleMenu]]**
 - **[[InputBox|InputBox]]**
