@@ -21,7 +21,4 @@ For parsing command line arguments and impementing your application logic there 
  - [[ConsoleMenu|ConsoleMenu]] 
     The ConsoleMenu is a fully functional menu/tree with keyboard and mouse navigation
 
- - [[InputBox|InputBox]]
-    The InputBox is a helper class to get type safe input from the user and supports a password mask
-
 ***
