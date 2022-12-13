@@ -71,5 +71,5 @@ This would display the content of the detailed help text.
 
 # Customize an argument
 
-The [ICustomizedHeader](https://github.com/bramerdaniel/ConsoLovers/blob/bc574bdc7ca6f1b86d1de709496feb4cd26834db/src/Core/ConsoLovers.ConsoleToolkit.Core/Help/ICustomizedHeader.cs) and ICustomizedFooter interfaces can be implemented by the arguments class to provide a header and a footer.
+The [ICustomizedHeader](https://github.com/bramerdaniel/ConsoLovers/blob/bc574bdc7ca6f1b86d1de709496feb4cd26834db/src/Core/ConsoLovers.ConsoleToolkit.Core/Help/ICustomizedHeader.cs) and [ICustomizedFooter](https://github.com/bramerdaniel/ConsoLovers/blob/bc574bdc7ca6f1b86d1de709496feb4cd26834db/src/Core/ConsoLovers.ConsoleToolkit.Core/Help/ICustomizedFooter.cs) interfaces can be implemented by the arguments class to provide a header and a footer.
 That way you can explain more details about what the command is doing, and how it can/shoud be used
