@@ -5,7 +5,7 @@ This is where the toolkit realy shines and does most of the work for you.
 
 In order to have a generated help you have to do two things.
 
-1. Declare a command property of type [HelpCommand](https://github.com/bramerdaniel/ConsoLovers/blob/master/src/ConsoLovers.ConsoleToolkit.Core/CommandLineArguments/HelpCommand.cs) in your arguments class and apply the [[CommandAttribute|CommandAttribute]] to it.
+1. Declare a command property of type [HelpCommand](https://github.com/bramerdaniel/ConsoLovers/blob/bc574bdc7ca6f1b86d1de709496feb4cd26834db/src/Core/ConsoLovers.ConsoleToolkit.Core/Help/HelpCommand.cs) in your arguments class and apply the [[CommandAttribute|CommandAttribute]] to it.
 This looks typically something like this:
 
 ```C#
