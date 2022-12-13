@@ -1,6 +1,6 @@
 # Attributes for the argument classes
 
-There are four attributes that derive from 'CommandLineAttribute' at the moment. 
+There are three attributes that derive from 'CommandLineAttribute' at the moment. 
 All of them can be used to decorate a property (normal fields are not supported) of your 'argument' class in order to give it a special meaning.
 - [[Argument|ArgumentAttribute]]
 - [[Option|OptionAttribute]]
