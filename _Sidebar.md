@@ -4,6 +4,7 @@
 - **[[ConsoleApplication|ConsoleApplication]]**
    * [[ApplicationBuilder|ApplicationBuilder]]
    * [[Execution pipeline|Execution pipeline]]
+   * [[Help generation|Help generation]]
 - **[[Dependency injection|Dependency Injection]]**
 - **[[ArgumentAttributes|ArgumentAttributes]]**
    * [[ArgumentAttribute|ArgumentAttribute]]
