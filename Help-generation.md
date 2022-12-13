@@ -68,3 +68,7 @@ If an argument of a command has specified a [[DetailedHelpText|DetailedHelpTextA
 > XCopyApp.exe -copy -sourcefile -?
 
 This would display the content of the detailed help text.
+
+
+The ICustomizedHeader and ICustomizedFooter interfaces can be implemented by the arguments class to provide a header and a footer.
+That way you can explain more details about what the command is doing, and how it can/shoud be used
