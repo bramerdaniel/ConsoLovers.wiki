@@ -1,0 +1,1 @@
+Every Property of your arguments class that is marked with the HelpTextAttribute will be part of the generated help.
